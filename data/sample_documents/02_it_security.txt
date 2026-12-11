@@ -1,0 +1,13 @@
+EMPLOYEE HANDBOOK — IT SECURITY POLICY
+Document owner: Information Technology
+Version: 1.0
+
+Passwords: Use a unique password for every company account. Passwords must contain at least 12 characters and include a mix of uppercase letters, lowercase letters, numbers, and symbols. Never share passwords with colleagues.
+
+Multi-factor authentication: Multi-factor authentication (MFA) must be enabled on company email, cloud storage, and remote-access accounts.
+
+Phishing: Do not open unexpected attachments or enter credentials through links in suspicious messages. Report suspected phishing emails to the IT Help Desk using the security-reporting option in the company email client.
+
+Lost devices: Report a lost or stolen company device to the IT Help Desk immediately. IT will disable access and guide the employee through the next steps.
+
+Public Wi-Fi: Do not access confidential company files over public Wi-Fi unless connected through the approved company VPN.

@@ -1,0 +1,18 @@
+EMPLOYEE FAQ — EXPENSE REIMBURSEMENT
+Document owner: Finance
+Version: 1.0
+
+Q: How do I submit an expense claim?
+A: Submit the claim through the company expense portal and attach itemised receipts.
+
+Q: What is the deadline?
+A: Submit travel expense claims within 10 calendar days after the trip ends.
+
+Q: Are receipts required?
+A: Yes. Itemised receipts are required for meal and local transport reimbursement.
+
+Q: Who approves the claim?
+A: The employee's department manager reviews and approves the claim. Finance processes approved claims.
+
+Q: Can I claim a personal shopping expense?
+A: No. Personal expenses are not reimbursable.
